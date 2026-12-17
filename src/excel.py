@@ -1,9 +1,12 @@
+from pathlib import Path
+
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
-def salvar_excel(lista_vagas, tecnologia):
+def salvar_excel(lista_vagas, tecnologia, pasta="output"):
+    """Salva as vagas numa planilha formatada e devolve o caminho do arquivo."""
     planilha = Workbook()
     aba = planilha.active
     aba.title = "Vagas"
@@ -78,4 +81,10 @@ def salvar_excel(lista_vagas, tecnologia):
 
     aba.add_table(tabela)
 
-    planilha.save(f"output/vagas_{tecnologia.lower()}.xlsx")
+    # Cria a pasta de saída se ela ainda não existir (antes dava erro na 1ª execução)
+    pasta_saida = Path(pasta)
+    pasta_saida.mkdir(parents=True, exist_ok=True)
+
+    caminho = pasta_saida / f"vagas_{tecnologia.lower()}.xlsx"
+    planilha.save(caminho)
+    return caminho
