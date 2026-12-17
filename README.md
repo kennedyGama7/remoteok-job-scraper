@@ -14,6 +14,7 @@ Aplicação desenvolvida em Python para realizar web scraping no site RemoteOK, 
 - 📝 Sistema de logs.
 - ⚠️ Tratamento de exceções.
 - 🏗️ Arquitetura modular.
+- ✅ Testes automatizados com pytest.
 
 ---
 
@@ -24,6 +25,7 @@ Aplicação desenvolvida em Python para realizar web scraping no site RemoteOK, 
 - OpenPyXL
 - Dataclasses
 - Logging
+- Pytest
 
 ---
 
@@ -48,13 +50,13 @@ Aplicação desenvolvida em Python para realizar web scraping no site RemoteOK, 
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/projeto_vagas_python.git
+git clone https://github.com/kennedyGama7/remoteok-job-scraper.git
 ```
 
 Entre na pasta:
 
 ```bash
-cd projeto_vagas_python
+cd remoteok-job-scraper
 ```
 
 Instale as dependências:
@@ -94,6 +96,20 @@ O programa irá:
 output/
 ```
 
+A pasta `output/` é criada automaticamente na primeira execução.
+
+## ✅ Testes
+
+Os testes automatizados conferem a geração da planilha (pasta criada, cabeçalho, uma linha por vaga e links clicáveis):
+
+```bash
+pytest
+```
+
+```text
+3 passed
+```
+
 ## 👨‍💻 Autor
 
 Desenvolvido por **João Kennedy Gama**.
@@ -108,7 +124,7 @@ Atualmente em transição de carreira para a área de tecnologia, estudando:
 
 ### Contato
 
-- LinkedIn: https://www.linkedin.com/in/joão-kennedy-gama
+- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/
 
 - GitHub: https://github.com/kennedyGama7
 
