@@ -124,7 +124,7 @@ Atualmente em transição de carreira para a área de tecnologia, estudando:
 
 ### Contato
 
-- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/
+- LinkedIn: https://www.linkedin.com/in/kennedygama/
 
 - GitHub: https://github.com/kennedyGama7
 
